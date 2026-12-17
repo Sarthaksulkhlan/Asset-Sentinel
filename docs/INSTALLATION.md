@@ -1,5 +1,7 @@
 # Installation
 
+Before installing an agent, confirm that the device can reach the configured backend URL over HTTPS and that its `.env` contains the current `ASSET_SENTINEL_AGENT_TOKEN`.
+
 ## Admin PC
 
 Run from the repository root in an elevated shell:
