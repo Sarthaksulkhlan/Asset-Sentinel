@@ -13,3 +13,7 @@ The Windows service entry point is `agent/windows/asset_sentinel_service.py`. Ro
 
 Logs and `.env` remain rooted at the repository root to preserve existing runtime behavior.
 
+## Trust boundaries
+
+Windows agents authenticate telemetry with a dedicated agent token. Dashboard users authenticate with signed user tokens and are constrained by their company scope; only the `SUPER_ADMIN` role can perform platform-wide operations. Neither the agent nor the frontend connects directly to PostgreSQL.
+
