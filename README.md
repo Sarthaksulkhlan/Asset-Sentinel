@@ -108,6 +108,8 @@ This is an architectural distinction, not a cosmetic one: a scan describes what 
 
 </div>
 
+[![Architecture diagram of sarthaksulkhlan/asset-sentinel](https://gitdiagram.com/sarthaksulkhlan/asset-sentinel/diagram.png)](https://gitdiagram.com/sarthaksulkhlan/asset-sentinel?utm_source=readme&utm_medium=picture)
+
 ## System Architecture
 
 ```mermaid
