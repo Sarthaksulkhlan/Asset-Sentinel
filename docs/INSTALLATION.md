@@ -12,6 +12,8 @@ install_service.bat
 
 This installs `AssetSentinelMonitoringService`, starts the backend service, configures automatic delayed start, and installs the active-application user-session helper when possible.
 
+Keep the pairing code confidential and enter it only at the local installer prompt. Pairing is required before the Windows service is registered.
+
 ## Non-Admin PC
 
 Run the backend manually:
