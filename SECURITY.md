@@ -42,6 +42,8 @@ To safeguard sensitive information, the following security practices are recomme
 
 Organizations should implement appropriate access controls and credential management procedures to further protect sensitive data.
 
+Rotate the agent token and JWT signing secret immediately if either is exposed. After rotation, update the deployed backend before enrolling or restarting Windows agents with the new agent token.
+
 ---
 
 ## Reporting Security Issues
