@@ -1,6 +1,6 @@
 # Setup
 
-1. Configure `.env` from `.env.example`.
+1. Create a local `.env` from `.env.example`, then set the database URL, JWT secret, agent token, and bootstrap administrator credentials. Keep `.env` out of source control.
 2. Install Python dependencies:
 
 ```powershell
