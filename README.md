@@ -472,3 +472,7 @@ Keep agent payloads, backend models, database migrations, and frontend types ali
 2. Run the relevant checks under `tools/verification/`.
 3. Document new environment variables, routes, migrations, and operational behavior.
 4. Never commit `.env`, credentials, access tokens, database URLs, or sensitive endpoint telemetry.
+
+## Operational Checks
+
+After deploying a backend or enrolling a device, confirm the backend is reachable over HTTPS, the agent reports a current heartbeat, and the dashboard shows the device under the expected company. Investigate service and agent output in `logs/` before retrying an installation.
