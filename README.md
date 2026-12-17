@@ -414,6 +414,7 @@ python agent/collectors/monitoring_agent.py --console
 | `ASSET_SENTINEL_JWT_SECRET` | Backend only | Signs and validates dashboard user tokens |
 | `VITE_API_BASE_URL` | Frontend only | Backend URL used for browser API requests |
 | `ASSET_SENTINEL_CORS_ORIGINS` | Backend only | Comma-separated allowed frontend origins |
+| `ASSET_SENTINEL_DISPLAY_TIMEZONE` | Backend only | IANA timezone used when displaying timestamps; defaults to `Asia/Kolkata` |
 | `SUPER_ADMIN_USERNAME`, `SUPER_ADMIN_EMAIL`, `SUPER_ADMIN_PASSWORD` | Backend only | Bootstrap platform administrator |
 | `SMTP_*`, `ALERT_EMAIL` | Backend only | OTP, alert, and support email delivery |
 
