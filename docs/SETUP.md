@@ -16,6 +16,8 @@ psql -d asset_sentinel -f database/migrations/auth_login_activity_migration.sql
 psql -d asset_sentinel -f database/migrations/enterprise_registration_migration.sql
 ```
 
+Apply every migration in `database/migrations/` in version-control order when provisioning a new database; the commands above show the initial enterprise migrations only.
+
 4. Start the backend:
 
 ```powershell
